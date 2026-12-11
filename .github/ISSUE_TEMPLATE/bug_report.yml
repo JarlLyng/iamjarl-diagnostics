@@ -1,0 +1,40 @@
+name: Bug report
+description: The package sends something it shouldn't, misses something it should, or doesn't build.
+title: '[Bug] '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. For security issues, **do not file a public issue**. See [SECURITY.md](https://github.com/JarlLyng/iamjarl-diagnostics/blob/main/SECURITY.md).
+        Please don't paste a DSN, an auth token or a full envelope here.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A one-line description of what's wrong.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      description: The tag your app pins, or a commit SHA.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
