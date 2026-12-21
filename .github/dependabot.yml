@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "chore(actions)"
+    labels:
+      - "dependencies"
+    # A week's wait keeps out most malicious versions, which are usually found
+    # and pulled within days. Security updates are not delayed.
+    cooldown:
+      default-days: 7
+
+  # sentry-cocoa. An upgrade changes what every app sends, so a pull request from
+  # here needs the envelope test in the README before it is merged.
+  - package-ecosystem: "swift"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "chore(deps)"
+    labels:
+      - "dependencies"
+    cooldown:
+      default-days: 7
