@@ -7,7 +7,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Dates are
 
 ## [Unreleased]
 
-## [1.0.0] - unreleased
+## [1.0.0] - 2026-12-21
 
 The diagnostics setup from Anvil Workout 1.11.0, made into a package the IAMJARL apps share
 (Anvil-Workout#140). An app that moves to it sends what Anvil 1.11.0 sends.
