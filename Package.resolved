@@ -1,13 +1,13 @@
 {
-  "originHash" : "a216cd00a20437941a739c706f89d80dbee83ffaaff56d4816b55abb4049f373",
+  "originHash" : "d00187b256f3854cb997f682fedf956901d2bb972222630340f075a2d77e1302",
   "pins" : [
     {
       "identity" : "sentry-cocoa",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/getsentry/sentry-cocoa",
       "state" : {
-        "revision" : "aa91bcf6bd6f383dbc49f38bf785d1d775c4f751",
-        "version" : "9.34.0"
+        "revision" : "1864341857f35cf8fafa38fb9426bfa021323c8c",
+        "version" : "9.38.0"
       }
     }
   ],
